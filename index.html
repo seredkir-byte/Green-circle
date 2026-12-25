@@ -1,0 +1,550 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Зелёный круг — городское волонтёрское движение. Посадки деревьев, сбор вторсырья и экологические мастер-классы. Присоединяйтесь к ближайшим акциям!">
+  <title>Зелёный круг — экологическое движение</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Зелёный круг — на главную">
+        <img src="assets/logo.svg" alt="Логотип Зелёный круг" class="brand-logo" width="220" height="56">
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#about">О движении</a>
+        <a class="nav-link" href="#activities">Активности</a>
+        <a class="nav-link" href="#stories">Истории</a>
+        <a class="nav-link" href="#join" data-open-modal>Присоединиться</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="sound-toggle" id="sound-toggle" aria-pressed="false" aria-label="Включить звук" title="Включить звук">
+          <span class="sound-icon" aria-hidden="true">
+            <svg class="icon-sound-on" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+              <path d="M15 9a4 4 0 0 1 0 6"/>
+              <path d="M19 5a8 8 0 0 1 0 14"/>
+            </svg>
+            <svg class="icon-sound-off" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+              <path d="M16 9l5 5"/>
+              <path d="M21 9l-5 5"/>
+            </svg>
+          </span>
+          <span class="sound-label" id="sound-label">Звук выкл.</span>
+        </button>
+        <button class="btn btn-primary btn-header" data-open-modal>Присоединиться к акции</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-label="Главный экран">
+      <div class="hero-bg-decor" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="leaf leaf-1"></span>
+        <span class="leaf leaf-2"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Городское волонтёрское движение
+          </p>
+          <h1 class="hero-title">
+            Делаем город <span class="text-accent">зеленее</span> вместе
+          </h1>
+          <p class="hero-lead">
+            «Зелёный круг» объединяет неравнодушных людей: мы сажаем деревья, собираем вторсырьё
+            и проводим экологические мастер-классы. Маленькое доброе дело сегодня — чище и уютнее город завтра.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-primary btn-lg" data-open-modal>
+              <span>Присоединиться к акции</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+            <a class="btn btn-outline btn-lg" href="#activities">Смотреть активности</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">120+</span>
+              <span class="stat-label">деревьев посажено</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">350+</span>
+              <span class="stat-label">волонтёров с нами</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2 т</span>
+              <span class="stat-label">вторсырья собрано</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <div class="hero-image-badge">
+              <span class="badge-icon" aria-hidden="true">🌿</span>
+              <span>Вместе — за чистый город</span>
+            </div>
+            <img src="assets/hero-real-photo.jpg" alt="Юные экологи сажают дерево на экологической акции" class="hero-image" width="1536" height="1024" loading="eager" fetchpriority="high">
+            <div class="hero-image-note">
+              <span class="note-dot" aria-hidden="true"></span>
+              Юные экологи сажают дерево
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Прокрутить вниз">
+        <span>Узнать больше</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+      </a>
+    </section>
+    <!-- About -->
+    <section class="section section-about" id="about">
+      <div class="container about-inner">
+        <div class="about-visual">
+          <div class="about-card-visual">
+            <div class="about-illustration">
+              <svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Дружная команда волонтёров">
+                <defs>
+                  <linearGradient id="abg" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#D9F5E8"/>
+                    <stop offset="100%" stop-color="#C8ECFA"/>
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="420" rx="32" fill="url(#abg)"/>
+                <circle cx="390" cy="80" r="70" fill="#FFF6B8" opacity="0.7"/>
+                <circle cx="390" cy="80" r="38" fill="#FFE88A" opacity="0.8"/>
+                <ellipse cx="100" cy="90" rx="60" ry="24" fill="#FFFFFF" opacity="0.7"/>
+                <ellipse cx="150" cy="82" rx="45" ry="30" fill="#FFFFFF" opacity="0.7"/>
+                <path d="M0 320 C80 290 160 310 240 290 C320 270 400 290 480 270 L480 420 L0 420 Z" fill="#8DD9AC"/>
+                <path d="M0 360 C100 340 200 355 300 340 C380 328 440 345 480 335 L480 420 L0 420 Z" fill="#6BC794"/>
+                <!-- tree -->
+                <g transform="translate(70,160)">
+                  <rect x="30" y="90" width="22" height="110" rx="7" fill="#8B6A4F"/>
+                  <circle cx="41" cy="65" r="50" fill="#4CAF7A"/>
+                  <circle cx="41" cy="40" r="38" fill="#6ED09A"/>
+                  <circle cx="41" cy="18" r="24" fill="#93E4B8"/>
+                </g>
+                <!-- tree 2 -->
+                <g transform="translate(340,190) scale(0.85)">
+                  <rect x="30" y="90" width="22" height="100" rx="7" fill="#8B6A4F"/>
+                  <circle cx="41" cy="65" r="48" fill="#3FA975"/>
+                  <circle cx="41" cy="42" r="36" fill="#66C892"/>
+                  <circle cx="41" cy="20" r="22" fill="#8FE0B0"/>
+                </g>
+                <!-- people group -->
+                <g transform="translate(170,200)">
+                  <ellipse cx="70" cy="175" rx="110" ry="16" fill="#4A8B6A" opacity="0.15"/>
+                  <!-- person 1 -->
+                  <rect x="8" y="90" width="34" height="60" rx="10" fill="#2FA97A"/>
+                  <path d="M10 145 L5 175 L25 175 L30 145 Z" fill="#4F7FA8"/>
+                  <path d="M35 145 L40 175 L60 175 L55 145 Z" fill="#5A8FBA"/>
+                  <circle cx="25" cy="70" r="18" fill="#F2C9A8"/>
+                  <path d="M8 72 C8 56 16 50 28 50 C40 50 46 58 44 74 C40 64 32 60 24 60 C16 60 10 66 8 74 Z" fill="#6B4C3B"/>
+                  <circle cx="20" cy="72" r="2" fill="#4A3A30"/><circle cx="32" cy="72" r="2" fill="#4A3A30"/>
+                  <path d="M23 80 C25 82 29 82 31 80" stroke="#4A3A30" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                  <!-- person 2 center -->
+                  <rect x="58" y="80" width="38" height="68" rx="10" fill="#6BCFE8"/>
+                  <path d="M60 143 L55 175 L75 175 L80 143 Z" fill="#5570A8"/>
+                  <path d="M86 143 L92 175 L112 175 L106 143 Z" fill="#6482BA"/>
+                  <circle cx="77" cy="60" r="20" fill="#F2C9A8"/>
+                  <path d="M58 62 C58 44 66 38 80 38 C94 38 100 46 98 64 C94 54 86 48 76 48 C66 48 60 56 58 64 Z" fill="#3E2E28"/>
+                  <circle cx="71" cy="62" r="2.2" fill="#4A3A30"/><circle cx="84" cy="62" r="2.2" fill="#4A3A30"/>
+                  <path d="M74 71 C77 74 82 74 85 71" stroke="#4A3A30" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                  <!-- person 3 -->
+                  <rect x="108" y="92" width="34" height="58" rx="10" fill="#7ED9A3"/>
+                  <path d="M110 145 L105 175 L125 175 L130 145 Z" fill="#4F7FA8"/>
+                  <path d="M135 145 L140 175 L160 175 L155 145 Z" fill="#5A8FBA"/>
+                  <circle cx="125" cy="72" r="18" fill="#E8C4A0"/>
+                  <path d="M108 74 C108 58 116 52 128 52 C140 52 146 60 144 76 C140 66 132 62 124 62 C116 62 110 68 108 76 Z" fill="#8A5A3A"/>
+                  <circle cx="120" cy="74" r="2" fill="#4A3A30"/><circle cx="132" cy="74" r="2" fill="#4A3A30"/>
+                  <path d="M123 82 C125 84 129 84 131 82" stroke="#4A3A30" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                  <!-- hands up / hearts -->
+                  <path d="M55 100 C45 85 35 80 30 90" fill="none" stroke="#F2C9A8" stroke-width="9" stroke-linecap="round"/>
+                  <path d="M100 95 C112 82 125 78 130 90" fill="none" stroke="#F2C9A8" stroke-width="9" stroke-linecap="round"/>
+                </g>
+                <!-- hearts -->
+                <g fill="#F4A7A0" opacity="0.8">
+                  <path d="M240 120 C240 112 232 108 228 114 C224 108 216 112 216 120 C216 130 228 138 228 138 C228 138 240 130 240 120 Z"/>
+                  <path d="M290 95 C290 89 284 86 281 90 C278 86 272 89 272 95 C272 103 281 109 281 109 C281 109 290 103 290 95 Z" fill="#A8E6CF"/>
+                </g>
+              </svg>
+            </div>
+            <div class="about-float-note">
+              <span class="about-float-icon" aria-hidden="true">🤝</span>
+              <div>
+                <strong>Дружная команда</strong>
+                <span>вместе делаем добрые дела</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>О движении</p>
+          <h2 class="section-title">Мы — «Зелёный круг», и нам <span class="text-accent">не всё равно</span></h2>
+          <p class="section-lead">
+            Мы городское волонтёрское движение, которое верит: забота о природе начинается с простых шагов.
+            Не нужно быть экспертом — достаточно желания помочь.
+          </p>
+          <p class="about-text">
+            Вместе мы высаживаем деревья в парках и дворах, организуем сбор вторсырья и проводим тёплые
+            экологические мастер-классы для детей и взрослых. Каждая акция — это новые друзья, полезные дела
+            и ощущение, что ты делаешь свой город по-настоящему живым.
+          </p>
+          <ul class="about-points">
+            <li class="about-point">
+              <span class="point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span>Открыты для всех — приходите сами, с друзьями или семьёй</span>
+            </li>
+            <li class="about-point">
+              <span class="point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span>Подскажем, что делать, и обеспечим всем необходимым на акции</span>
+            </li>
+            <li class="about-point">
+              <span class="point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span>Делаем экологию понятной, дружелюбной и по-настоящему тёплой</span>
+            </li>
+          </ul>
+          <button class="btn btn-primary" data-open-modal>Хочу в команду</button>
+        </div>
+      </div>
+    </section>
+    <!-- Activities / Cards -->
+    <section class="section section-activities" id="activities">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-dot" aria-hidden="true"></span>Ближайшие активности</p>
+          <h2 class="section-title">Выберите доброе дело <span class="text-accent">по душе</span></h2>
+          <p class="section-lead section-lead-center">
+            Каждый месяц мы проводим акции в разных районах города. Присоединяйтесь — мы рады каждому!
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="activity-card">
+            <div class="card-top">
+              <div class="card-icon card-icon-green" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22v-8"/>
+                  <path d="M12 14c-4 0-7-3-7-7 4 0 7 3 7 7Z"/>
+                  <path d="M12 14c4 0 7-3 7-7-4 0-7 3-7 7Z"/>
+                  <path d="M12 10c0-3 1.5-5.5 4-7-1 2.5-1 5-4 7Z"/>
+                  <path d="M12 10c0-3-1.5-5.5-4-7 1 2.5 1 5 4 7Z"/>
+                  <path d="M8 22h8"/>
+                </svg>
+              </div>
+              <span class="card-tag">Ближайшая акция</span>
+            </div>
+            <h3 class="card-title">Посадка деревьев</h3>
+            <p class="card-text">
+              Высаживаем саженцы в парках и дворах, чтобы городу стало больше тени, свежего воздуха и красоты.
+              Покажем, как сажать правильно, и дадим всё нужное.
+            </p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                Суббота, 10:00
+              </span>
+              <span class="meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-5.4 7-11.2A7 7 0 0 0 5 10.8C5 16.6 12 22 12 22Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+                Парк «Берёзовая роща»
+              </span>
+            </div>
+            <button class="card-link" data-open-modal data-activity="Посадка деревьев">
+              <span>Присоединиться</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <article class="activity-card">
+            <div class="card-top">
+              <div class="card-icon card-icon-blue" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 7l1-3h8l1 3"/>
+                  <path d="M5 7h14l-1 13H6L5 7Z"/>
+                  <path d="M9 11v5"/>
+                  <path d="M15 11v5"/>
+                  <path d="M12 11v5"/>
+                </svg>
+              </div>
+              <span class="card-tag card-tag-blue">Ближайшая акция</span>
+            </div>
+            <h3 class="card-title">Сбор вторсырья</h3>
+            <p class="card-text">
+              Собираем бумагу, пластик и крышечки, чтобы дать материалам вторую жизнь. Помогаем разобраться,
+              что и как можно сдать, — это проще, чем кажется.
+            </p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                Воскресенье, 12:00
+              </span>
+              <span class="meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-5.4 7-11.2A7 7 0 0 0 5 10.8C5 16.6 12 22 12 22Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+                Площадь у Дома культуры
+              </span>
+            </div>
+            <button class="card-link" data-open-modal data-activity="Сбор вторсырья">
+              <span>Присоединиться</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <article class="activity-card">
+            <div class="card-top">
+              <div class="card-icon card-icon-mint" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3 9.5 8.5 3 9.5l4.7 4.6L6.5 21 12 17.5 17.5 21l-1.2-6.9L21 9.5l-6.5-1Z"/>
+                </svg>
+              </div>
+              <span class="card-tag card-tag-mint">Ближайшая акция</span>
+            </div>
+            <h3 class="card-title">Эко-мастер-классы</h3>
+            <p class="card-text">
+              Учимся делать полезные вещи своими руками: эко-сумки, кормушки, поделки из природных материалов.
+              Интересно и детям, и взрослым.
+            </p>
+            <div class="card-meta">
+              <span class="meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                Среда, 16:00
+              </span>
+              <span class="meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-5.4 7-11.2A7 7 0 0 0 5 10.8C5 16.6 12 22 12 22Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+                Библиотека, зал №2
+              </span>
+            </div>
+            <button class="card-link" data-open-modal data-activity="Эко-мастер-класс">
+              <span>Присоединиться</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </article>
+        </div>
+
+        <div class="activities-note">
+          <div class="activities-note-icon" aria-hidden="true">💚</div>
+          <p><strong>Не нашли подходящую акцию?</strong> Оставьте заявку — мы подскажем, где помощь нужна прямо сейчас.</p>
+          <button class="btn btn-outline" data-open-modal>Оставить заявку</button>
+        </div>
+      </div>
+    </section>
+    <!-- Stories / Reviews -->
+    <section class="section section-stories" id="stories">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-dot" aria-hidden="true"></span>Истории волонтёров</p>
+          <h2 class="section-title">Тёплые слова от <span class="text-accent">наших друзей</span></h2>
+          <p class="section-lead section-lead-center">
+            «Зелёный круг» — это в первую очередь люди. Вот что они рассказывают о наших акциях.
+          </p>
+        </div>
+
+        <div class="stories-grid">
+          <article class="story-card">
+            <div class="story-top">
+              <div class="story-avatar" aria-hidden="true" style="--av:#D9F5E8; --av2:#2FA97A;">
+                <span>А</span>
+              </div>
+              <div class="story-person">
+                <strong class="story-name">Анна, 16 лет</strong>
+                <span class="story-role">волонтёр на посадках</span>
+              </div>
+              <div class="story-quote-mark" aria-hidden="true">“</div>
+            </div>
+            <p class="story-text">
+              Пришла первый раз с подругой — и втянулась! Мы посадили десять саженцев в парке,
+              а потом ещё долго гуляли и радовались, что это наше общее дело. Атмосфера очень дружелюбная.
+            </p>
+            <div class="story-tag">🌱 Посадка деревьев</div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-top">
+              <div class="story-avatar" aria-hidden="true" style="--av:#DDF3FB; --av2:#4AAFD0;">
+                <span>М</span>
+              </div>
+              <div class="story-person">
+                <strong class="story-name">Михаил</strong>
+                <span class="story-role">папа и участник акций</span>
+              </div>
+              <div class="story-quote-mark" aria-hidden="true">“</div>
+            </div>
+            <p class="story-text">
+              Ходим на сбор вторсырья всей семьёй. Дети теперь сами напоминают, что крышечки нужно собрать.
+              Нравится, что всё организовано просто и понятно — приезжай и помогай.
+            </p>
+            <div class="story-tag">♻️ Сбор вторсырья</div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-top">
+              <div class="story-avatar" aria-hidden="true" style="--av:#E8F9EE; --av2:#5FC489;">
+                <span>В</span>
+              </div>
+              <div class="story-person">
+                <strong class="story-name">Вика</strong>
+                <span class="story-role">участница мастер-классов</span>
+              </div>
+              <div class="story-quote-mark" aria-hidden="true">“</div>
+            </div>
+            <p class="story-text">
+              На эко-мастер-классе мы сшили многоразовые сумки-шопперы. Было весело, уютно и полезно.
+              Теперь пользуюсь своей сумкой каждый день и вспоминаю нашу команду.
+            </p>
+            <div class="story-tag">✨ Эко-мастер-класс</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join CTA band -->
+    <section class="section join-band" id="join">
+      <div class="container join-band-inner">
+        <div class="join-band-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Присоединяйтесь</p>
+          <h2 class="section-title">Одно доброе дело — и город уже <span class="text-accent">чуть лучше</span></h2>
+          <p class="section-lead">
+            Оставьте заявку, и мы передадим её куратору акции. Он свяжется с вами, подскажет детали
+            и поможет выбрать удобное время.
+          </p>
+        </div>
+        <div class="join-band-action">
+          <button class="btn btn-primary btn-lg" data-open-modal>
+            <span>Присоединиться к акции</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <p class="join-band-note">Это бесплатно и ни к чему не обязывает</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Логотип Зелёный круг" class="footer-logo" width="220" height="56">
+        <p class="footer-tagline">Городское волонтёрское движение. Вместе делаем город зеленее и чище.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-heading">Разделы</p>
+        <a href="#about">О движении</a>
+        <a href="#activities">Активности</a>
+        <a href="#stories">Истории</a>
+        <a href="#join" data-open-modal>Присоединиться</a>
+      </div>
+      <div class="footer-info">
+        <p class="footer-heading">Важно</p>
+        <p class="footer-note">
+          <span class="footer-note-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </span>
+          <span>Заявка с сайта передаётся куратору движения. Прямые контакты организаторов на сайте не публикуются.</span>
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «Зелёный круг». Экологическое движение.</p>
+      <p class="footer-bottom-note">Сделано с заботой о природе 🌿</p>
+    </div>
+  </footer>
+  <!-- Modal -->
+  <div class="modal" id="join-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть окно">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+      </button>
+
+      <div class="modal-body" id="modal-form-wrap">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Заявка на участие</p>
+        <h2 class="modal-title" id="modal-title">Присоединиться к акции</h2>
+        <p class="modal-lead">Заполните короткую форму — и куратор свяжется с вами, чтобы подсказать детали.</p>
+
+        <form class="join-form" id="join-form" novalidate>
+          <div class="form-field">
+            <label class="form-label" for="name">Как вас зовут <span class="req">*</span></label>
+            <input class="form-input" type="text" id="name" name="name" autocomplete="name" placeholder="Например, Аня" required>
+            <p class="field-error" id="err-name" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact">Как с вами связаться <span class="req">*</span></label>
+            <input class="form-input" type="text" id="contact" name="contact" placeholder="Телефон или ник в мессенджере" required>
+            <p class="field-hint">Напишите удобный способ связи — он нужен только для ответа по заявке.</p>
+            <p class="field-error" id="err-contact" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="activity">Какая акция вам интересна</label>
+            <select class="form-input form-select" id="activity" name="activity">
+              <option value="Любая акция">Любая акция — подскажите, где нужна помощь</option>
+              <option value="Посадка деревьев">Посадка деревьев</option>
+              <option value="Сбор вторсырья">Сбор вторсырья</option>
+              <option value="Эко-мастер-класс">Эко-мастер-класс</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="message">Комментарий (необязательно)</label>
+            <textarea class="form-input form-textarea" id="message" name="message" rows="3" placeholder="Например: приду с другом, могу после 12:00"></textarea>
+          </div>
+
+          <div class="form-consent">
+            <label class="checkbox-label">
+              <input type="checkbox" id="consent" name="consent" required>
+              <span class="checkbox-custom" aria-hidden="true"></span>
+              <span class="checkbox-text">Я согласен(на), что моя заявка будет передана куратору движения для обратной связи <span class="req">*</span></span>
+            </label>
+            <p class="field-error" id="err-consent" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span>Отправить заявку</span>
+          </button>
+
+          <p class="form-safe-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="vertical-align:-2px; flex-shrink:0;"><path d="M12 3 20 6v5c0 5.5-3.5 8.5-8 10-4.5-1.5-8-4.5-8-10V6l8-3Z"/><path d="m9 12 2 2 4-5"/></svg>
+            <span>Прямые контакты организаторов на сайте не публикуются. Заявка передаётся через куратора.</span>
+          </p>
+        </form>
+      </div>
+
+      <div class="modal-success" id="modal-success" aria-live="polite">
+        <div class="success-icon" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>
+        </div>
+        <h3 class="success-title">Заявка отправлена!</h3>
+        <p class="success-text">
+          Спасибо, что хотите сделать город зеленее. Ваша заявка передана куратору — он свяжется с вами и подскажет детали ближайшей акции.
+        </p>
+        <div class="success-summary" id="success-summary"></div>
+        <button class="btn btn-primary" id="success-close">Отлично!</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

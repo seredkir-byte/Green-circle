@@ -1,0 +1,265 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Волонтёры сажают деревья и заботятся о городе">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9EEFA"/>
+      <stop offset="60%" stop-color="#E9F9F2"/>
+      <stop offset="100%" stop-color="#D7F0E3"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8ED7A8"/>
+      <stop offset="100%" stop-color="#5FBE86"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6FC79A"/>
+      <stop offset="100%" stop-color="#3FA975"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BFE8C9"/>
+      <stop offset="100%" stop-color="#9DD7AE"/>
+    </linearGradient>
+    <linearGradient id="leafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7AD9A0"/>
+      <stop offset="100%" stop-color="#2E9B66"/>
+    </linearGradient>
+    <linearGradient id="leafB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A3E8BF"/>
+      <stop offset="100%" stop-color="#4DBA82"/>
+    </linearGradient>
+    <filter id="softShadow" x="-5%" y="-5%" width="115%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2E7D63" flood-opacity="0.15"/>
+    </filter>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6B8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFF6B8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <ellipse cx="960" cy="140" rx="160" ry="160" fill="url(#sun)"/>
+  <circle cx="960" cy="140" r="52" fill="#FFE88A" opacity="0.9"/>
+
+  <!-- clouds -->
+  <g fill="#FFFFFF" opacity="0.75">
+    <ellipse cx="180" cy="130" rx="90" ry="34"/>
+    <ellipse cx="250" cy="120" rx="70" ry="42"/>
+    <ellipse cx="320" cy="135" rx="80" ry="30"/>
+    <ellipse cx="760" cy="100" rx="70" ry="28"/>
+    <ellipse cx="820" cy="92" rx="55" ry="36"/>
+    <ellipse cx="880" cy="105" rx="65" ry="26"/>
+  </g>
+
+  <!-- distant city silhouette -->
+  <g fill="#B7DCEB" opacity="0.55">
+    <rect x="80" y="260" width="60" height="170" rx="4"/>
+    <rect x="150" y="220" width="80" height="210" rx="4"/>
+    <rect x="240" y="280" width="50" height="150" rx="4"/>
+    <rect x="300" y="240" width="90" height="190" rx="4"/>
+    <rect x="400" y="290" width="55" height="140" rx="4"/>
+    <rect x="760" y="250" width="70" height="180" rx="4"/>
+    <rect x="840" y="210" width="90" height="220" rx="4"/>
+    <rect x="940" y="270" width="60" height="160" rx="4"/>
+    <rect x="1010" y="230" width="85" height="200" rx="4"/>
+    <rect x="1105" y="280" width="60" height="150" rx="4"/>
+  </g>
+  <!-- windows -->
+  <g fill="#EAF9FF" opacity="0.7">
+    <rect x="165" y="240" width="12" height="16" rx="2"/><rect x="190" y="240" width="12" height="16" rx="2"/>
+    <rect x="165" y="270" width="12" height="16" rx="2"/><rect x="190" y="270" width="12" height="16" rx="2"/>
+    <rect x="165" y="300" width="12" height="16" rx="2"/><rect x="190" y="300" width="12" height="16" rx="2"/>
+    <rect x="855" y="235" width="14" height="18" rx="2"/><rect x="885" y="235" width="14" height="18" rx="2"/>
+    <rect x="855" y="270" width="14" height="18" rx="2"/><rect x="885" y="270" width="14" height="18" rx="2"/>
+    <rect x="855" y="305" width="14" height="18" rx="2"/><rect x="885" y="305" width="14" height="18" rx="2"/>
+    <rect x="1025" y="255" width="12" height="16" rx="2"/><rect x="1050" y="255" width="12" height="16" rx="2"/>
+    <rect x="1025" y="285" width="12" height="16" rx="2"/><rect x="1050" y="285" width="12" height="16" rx="2"/>
+  </g>
+
+  <!-- hills -->
+  <path d="M0 470 C150 420 300 380 480 410 C660 440 760 360 920 390 C1040 412 1120 430 1200 410 L1200 800 L0 800 Z" fill="url(#hill1)"/>
+  <path d="M0 560 C180 520 340 540 520 500 C700 460 860 500 1020 480 C1100 470 1160 490 1200 500 L1200 800 L0 800 Z" fill="url(#hill2)"/>
+  <path d="M0 640 C200 610 420 630 620 610 C820 590 980 620 1200 600 L1200 800 L0 800 Z" fill="url(#ground)"/>
+
+  <!-- path -->
+  <path d="M420 800 C470 720 560 680 640 660 C740 635 860 650 940 700 C1000 740 1040 770 1080 800 Z" fill="#F2EBD9" opacity="0.7"/>
+
+  <!-- trees back -->
+  <g>
+    <g transform="translate(120,360)">
+      <rect x="28" y="90" width="26" height="120" rx="8" fill="#8B6A4F"/>
+      <ellipse cx="41" cy="70" rx="58" ry="55" fill="#4CAF7A"/>
+      <ellipse cx="41" cy="45" rx="44" ry="40" fill="#6BCF96"/>
+      <ellipse cx="41" cy="20" rx="28" ry="26" fill="#8FE0B0"/>
+    </g>
+    <g transform="translate(1030,340) scale(1.05)">
+      <rect x="28" y="90" width="26" height="130" rx="8" fill="#8B6A4F"/>
+      <ellipse cx="41" cy="70" rx="58" ry="55" fill="#3FA975"/>
+      <ellipse cx="41" cy="45" rx="44" ry="40" fill="#66C892"/>
+      <ellipse cx="41" cy="20" rx="28" ry="26" fill="#8FE0B0"/>
+    </g>
+    <g transform="translate(560,350) scale(0.85)">
+      <rect x="28" y="90" width="24" height="110" rx="8" fill="#8B6A4F"/>
+      <ellipse cx="40" cy="70" rx="52" ry="50" fill="#52B882"/>
+      <ellipse cx="40" cy="45" rx="40" ry="36" fill="#79D4A5"/>
+    </g>
+  </g>
+
+  <!-- recycling bins -->
+  <g transform="translate(860,560)" filter="url(#softShadow)">
+    <g transform="translate(0,0)">
+      <rect x="0" y="20" width="70" height="100" rx="10" fill="#6BCFE8"/>
+      <rect x="6" y="8" width="58" height="18" rx="6" fill="#58B9D4"/>
+      <path d="M22 55 L48 55 L42 85 L28 85 Z" fill="none" stroke="#EAFBFF" stroke-width="3"/>
+      <path d="M35 48 L35 40 M28 48 L42 48" stroke="#EAFBFF" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(78,10)">
+      <rect x="0" y="20" width="70" height="90" rx="10" fill="#7ED9A3"/>
+      <rect x="6" y="8" width="58" height="18" rx="6" fill="#5FC98A"/>
+      <path d="M25 60 C25 50 45 50 45 60 C45 72 35 80 35 80 C35 80 25 72 25 60 Z" fill="none" stroke="#F1FFF8" stroke-width="2.8"/>
+      <path d="M35 56 L35 72" stroke="#F1FFF8" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- small planted sprouts -->
+  <g>
+    <g transform="translate(250,640)">
+      <path d="M30 50 C30 30 10 20 5 10 C20 10 35 25 35 40" fill="#5FC489"/>
+      <path d="M35 50 C35 28 58 18 65 8 C50 8 32 24 32 42" fill="#3FA975"/>
+      <path d="M33 40 L33 70" stroke="#5A9B6A" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="33" cy="72" rx="18" ry="6" fill="#8B6A4F" opacity="0.35"/>
+    </g>
+    <g transform="translate(700,660) scale(0.9)">
+      <path d="M30 50 C30 30 10 20 5 10 C20 10 35 25 35 40" fill="#7AD9A0"/>
+      <path d="M35 50 C35 28 58 18 65 8 C50 8 32 24 32 42" fill="#4DBA82"/>
+      <path d="M33 40 L33 70" stroke="#5A9B6A" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="33" cy="72" rx="18" ry="6" fill="#8B6A4F" opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- main characters -->
+  <!-- person left: planting tree -->
+  <g transform="translate(330,430)" filter="url(#softShadow)">
+    <!-- shadow -->
+    <ellipse cx="85" cy="285" rx="95" ry="16" fill="#4A8B6A" opacity="0.18"/>
+    <!-- sapling being planted -->
+    <g transform="translate(150,120)">
+      <rect x="22" y="60" width="12" height="90" rx="5" fill="#8B6A4F"/>
+      <circle cx="28" cy="35" r="34" fill="#4EB67D"/>
+      <circle cx="14" cy="52" r="22" fill="#6ED09A"/>
+      <circle cx="46" cy="50" r="20" fill="#3FA975"/>
+      <circle cx="28" cy="18" r="18" fill="#8BE3B0"/>
+    </g>
+    <!-- ground mound -->
+    <ellipse cx="175" cy="255" rx="55" ry="18" fill="#9A7758"/>
+    <ellipse cx="175" cy="248" rx="45" ry="12" fill="#B08A67"/>
+    <!-- person -->
+    <!-- legs -->
+    <path d="M70 200 L55 275 L80 280 L95 215 Z" fill="#4F7FA8"/>
+    <path d="M100 200 L118 275 L143 270 L125 210 Z" fill="#5A8FBA"/>
+    <!-- shoes -->
+    <ellipse cx="68" cy="282" rx="26" ry="10" fill="#6B5B4F"/>
+    <ellipse cx="132" cy="276" rx="26" ry="10" fill="#6B5B4F"/>
+    <!-- body/shirt -->
+    <path d="M55 120 C55 100 75 90 95 90 C120 90 140 105 140 130 L135 205 L65 205 Z" fill="#2FA97A"/>
+    <!-- sleeve left -->
+    <path d="M60 125 C35 140 25 165 30 185 L55 178 L75 145 Z" fill="#27946A"/>
+    <!-- sleeve right reaching to tree -->
+    <path d="M130 125 C155 135 170 150 175 170 L152 182 L118 150 Z" fill="#27946A"/>
+    <!-- collar/v -->
+    <path d="M85 92 L97 120 L112 92" fill="none" stroke="#A8EED0" stroke-width="2"/>
+    <!-- arms -->
+    <path d="M38 180 C45 188 60 188 72 178" fill="none" stroke="#F2C9A8" stroke-width="14" stroke-linecap="round"/>
+    <path d="M168 172 C160 185 145 190 132 182" fill="none" stroke="#F2C9A8" stroke-width="14" stroke-linecap="round"/>
+    <!-- hands -->
+    <circle cx="72" cy="178" r="10" fill="#F2C9A8"/>
+    <circle cx="132" cy="182" r="10" fill="#F2C9A8"/>
+    <!-- neck -->
+    <rect x="88" y="72" width="18" height="22" rx="6" fill="#F2C9A8"/>
+    <!-- head -->
+    <ellipse cx="97" cy="52" rx="30" ry="32" fill="#F2C9A8"/>
+    <!-- hair -->
+    <path d="M67 52 C67 28 80 18 100 18 C120 18 130 32 128 55 C124 42 112 36 98 36 C82 36 72 44 67 58 Z" fill="#6B4C3B"/>
+    <!-- face -->
+    <circle cx="88" cy="54" r="3" fill="#4A3A30"/>
+    <circle cx="108" cy="54" r="3" fill="#4A3A30"/>
+    <path d="M92 66 C96 70 102 70 106 66" fill="none" stroke="#4A3A30" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="82" cy="62" r="4" fill="#F2A9A0" opacity="0.5"/>
+    <circle cx="114" cy="62" r="4" fill="#F2A9A0" opacity="0.5"/>
+  </g>
+
+  <!-- person right: holding recycling bag / waving -->
+  <g transform="translate(620,450)" filter="url(#softShadow)">
+    <ellipse cx="80" cy="265" rx="85" ry="15" fill="#4A8B6A" opacity="0.18"/>
+    <!-- legs -->
+    <path d="M65 185 L58 255 L82 258 L92 195 Z" fill="#5570A8"/>
+    <path d="M95 185 L108 255 L132 250 L120 195 Z" fill="#6482BA"/>
+    <ellipse cx="70" cy="260" rx="24" ry="9" fill="#7A6A5F"/>
+    <ellipse cx="122" cy="254" rx="24" ry="9" fill="#7A6A5F"/>
+    <!-- dress/top -->
+    <path d="M50 115 C50 92 72 82 95 82 C120 82 142 95 142 120 L150 195 L45 195 Z" fill="#6BCFE8"/>
+    <!-- apron -->
+    <path d="M68 120 L62 185 L128 185 L122 120 C110 130 80 130 68 120 Z" fill="#F4FBF8" opacity="0.55"/>
+    <!-- pocket leaf emblem -->
+    <path d="M95 150 C95 143 89 139 89 145 C89 150 95 155 95 155 C95 155 101 150 101 145 C101 139 95 143 95 150 Z" fill="#5FC489"/>
+    <!-- left arm down holding bag -->
+    <path d="M55 120 C30 140 22 170 30 195 L55 185 L72 140 Z" fill="#58B9D4"/>
+    <path d="M36 190 C42 200 55 200 64 190" fill="none" stroke="#F2C9A8" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="62" cy="190" r="9" fill="#F2C9A8"/>
+    <!-- bag -->
+    <path d="M15 195 L55 195 L60 250 C60 260 50 268 35 268 C20 268 10 260 10 250 Z" fill="#A7E6C7"/>
+    <path d="M25 195 C25 182 45 182 45 195" fill="none" stroke="#7BC9A5" stroke-width="3"/>
+    <path d="M28 225 L42 225 L40 245 L30 245 Z" fill="none" stroke="#5FAF86" stroke-width="2.5"/>
+    <circle cx="35" cy="220" r="2" fill="#5FAF86"/>
+    <!-- right arm waving -->
+    <path d="M135 120 C160 105 175 80 170 55 L148 60 L120 105 Z" fill="#58B9D4"/>
+    <path d="M165 60 C158 50 145 52 140 65" fill="none" stroke="#F2C9A8" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="165" cy="58" r="9" fill="#F2C9A8"/>
+    <!-- neck/head -->
+    <rect x="86" y="64" width="18" height="22" rx="6" fill="#F2C9A8"/>
+    <ellipse cx="95" cy="44" rx="28" ry="30" fill="#F2C9A8"/>
+    <!-- hair -->
+    <path d="M67 46 C67 22 80 12 98 12 C118 12 126 28 124 50 C120 38 108 30 94 30 C80 30 72 40 67 52 Z" fill="#3E2E28"/>
+    <path d="M122 45 C128 55 128 75 120 90" fill="none" stroke="#3E2E28" stroke-width="5" stroke-linecap="round"/>
+    <!-- face -->
+    <circle cx="87" cy="46" r="3" fill="#4A3A30"/>
+    <circle cx="105" cy="46" r="3" fill="#4A3A30"/>
+    <path d="M90 58 C94 63 100 63 104 58" fill="none" stroke="#4A3A30" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="81" cy="54" r="4" fill="#F2A9A0" opacity="0.5"/>
+    <circle cx="111" cy="54" r="4" fill="#F2A9A0" opacity="0.5"/>
+  </g>
+
+  <!-- floating eco icons -->
+  <g opacity="0.85">
+    <g transform="translate(250,200)">
+      <circle cx="0" cy="0" r="28" fill="#FFFFFF" opacity="0.8"/>
+      <path d="M-2 10 C-2 10 -14 -2 -14 -10 C-14 -18 -6 -22 0 -16 C6 -22 14 -18 14 -10 C14 -2 2 10 2 10 Z" fill="#5FCF96"/>
+    </g>
+    <g transform="translate(980,300)">
+      <circle cx="0" cy="0" r="26" fill="#FFFFFF" opacity="0.8"/>
+      <path d="M0 -12 L3 -4 L12 -4 L5 2 L8 10 L0 5 L-8 10 L-5 2 L-12 -4 L-3 -4 Z" fill="#7DD8F0"/>
+    </g>
+  </g>
+
+  <!-- birds -->
+  <g stroke="#5A9AB0" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M520 170 C535 155 545 155 560 170 C575 155 585 155 600 170"/>
+    <path d="M640 210 C650 200 658 200 668 210 C678 200 686 200 696 210"/>
+  </g>
+
+  <!-- foreground flowers -->
+  <g>
+    <g transform="translate(80,720)">
+      <ellipse cx="0" cy="0" rx="10" ry="18" fill="#7AD9A0" transform="rotate(-20)"/>
+      <ellipse cx="18" cy="5" rx="10" ry="18" fill="#5FC489" transform="rotate(20)"/>
+      <circle cx="9" cy="-18" r="8" fill="#FFE8A0"/>
+      <circle cx="9" cy="-18" r="4" fill="#FFC96A"/>
+      <path d="M9 0 L9 30" stroke="#6AAF7A" stroke-width="3"/>
+    </g>
+    <g transform="translate(1120,730)">
+      <ellipse cx="0" cy="0" rx="9" ry="16" fill="#7AD9A0" transform="rotate(-15)"/>
+      <ellipse cx="16" cy="4" rx="9" ry="16" fill="#5FC489" transform="rotate(20)"/>
+      <circle cx="8" cy="-15" r="7" fill="#C9F0FF"/>
+      <circle cx="8" cy="-15" r="3.5" fill="#8DD8F0"/>
+      <path d="M8 0 L8 28" stroke="#6AAF7A" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
